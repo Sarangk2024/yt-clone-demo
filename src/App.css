@@ -1,0 +1,61 @@
+/* src/App.css */
+body {
+  margin: 0;
+  background-color: #121212; /* Dark background similar to YouTube */
+  color: #fff; /* White text color */
+  font-family: 'Roboto', 'Arial', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.search-bar {
+  border: none;
+  outline: none;
+  width: 300px;
+  padding: 8px;
+  font-size: 16px;
+  background: transparent;
+  color: #fff;
+}
+
+.category-btn {
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background: transparent;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 20px;
+  margin-bottom: 5px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.category-btn:hover {
+  background-color: #383838; /* A subtle grey for hover */
+}
+
+.category-btn.active {
+  background-color: #FC1503; /* Active button is red */
+  color: #fff;
+  font-weight: bold;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background-color: #2c2c2c;
+}
+
+/* Add an icon for the logo for better resolution */
+.logo {
+  filter: brightness(0) invert(1);
+}
